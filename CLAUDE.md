@@ -22,7 +22,7 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
   - **5280**: frontend (Vite)
   - **8680**: runtime (my-copilot-app/server.agents.ts, one CopilotRuntime per path prefix)
   - **8681**: quickstart agent (backend/AGUIServer, .NET: the main .NET quickstart's Program.cs)
-  - **8682**: page agents (.NET): build with agents, shared state, HITL, readables, sub-agents
+  - **8682**: page agents (backend/PageAgents, .NET): build with agents, shared state, state rendering, tool rendering, HITL, readables, sub-agents
   - **8685**: the Vue quickstart's own server.ts (BuiltInAgent, quickstart route only)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Copied from ms-agent-python/vue: the Vue guide pages' code is the same on both doc trees; the agents are .NET (backend/AGUIServer), not Python.

@@ -23,3 +23,7 @@ Stack: `@copilotkit/vue` / `@copilotkit/runtime` (npm latest in CI), Vite · `Mi
 ### [Quickstart](https://docs.copilotkit.ai/vue/ms-agent-dotnet/quickstart)
 
 **#1** The runtime file registers a `BuiltInAgent`; the page shows no .NET agent code (team doc). The harness runs the main .NET quickstart's `Program.cs` for the other pages.
+
+## Backend notes (harness)
+
+- The guide pages' .NET agents run in `backend/PageAgents` (8682), the same project as the React harness; each file in `Pages/` says what is verbatim. Sub-agents: the page's `SubagentsAgent.cs` targets an older Microsoft.Agents.AI (`AgentThread`, `AgentRunResponse`) and does not compile; the Quickstart agent answers at `/subagents`. Shared State: the `StateStreamingAgent` excerpt elides its core; harness-authored middle. Tool Rendering: `agent/Program.cs` cannot be built (`MapAGUI`, undefined factories); harness agent with the page's `get_weather`.

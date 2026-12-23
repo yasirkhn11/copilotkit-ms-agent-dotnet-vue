@@ -1,8 +1,8 @@
 // HARNESS: the Vue quickstart (docs.copilotkit.ai/vue/ms-agent-dotnet) only sets up BuiltInAgent; no Vue page shows
 // a runtime that reaches a Microsoft Agent Framework agent. This is the Vue quickstart's server.ts
 // (createCopilotNodeListener) with HttpAgents in place of BuiltInAgent, one CopilotRuntime per path prefix:
-//   /api/copilotkit            -> 8681 quickstart agent (backend/main.py, MS Agent Framework quickstart main.py)
-//   /<page>/api/copilotkit     -> 8682 page agents (backend/pages.py)
+//   /api/copilotkit            -> 8681 quickstart agent (backend/AGUIServer, the main .NET quickstart Program.cs)
+//   /<page>/api/copilotkit     -> 8682 page agents (backend/PageAgents, .NET)
 //   chat + threads prefixes    -> server.chat.ts
 // Port 8680 (doc: 8200, QA-RULES §4).
 import { createServer } from "node:http";
@@ -12,7 +12,7 @@ import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 import { chatListeners } from "./server.chat"; // HARNESS (chat pages): their runtimes, see server.chat.ts
 
 const AGENT_URL = process.env.AGENT_URL ?? "http://localhost:8681/"; // HARNESS: doc 8000 -> 8681
-const PAGES_URL = process.env.PAGES_URL ?? "http://localhost:8682"; // HARNESS: backend/pages.py
+const PAGES_URL = process.env.PAGES_URL ?? "http://localhost:8682"; // HARNESS: backend/PageAgents (.NET)
 
 function runtimeFor(url: string, extra: Record<string, unknown> = {}) {
   return new CopilotRuntime({
@@ -35,7 +35,7 @@ const RUNTIMES: Record<string, string> = {
   "/build-with-agents": `${PAGES_URL}/build-with-agents`,
   "/shared-state": `${PAGES_URL}/shared-state`,
   "/shared-state-streaming": `${PAGES_URL}/shared-state-streaming`,
-  // State Rendering: the page's own shared_state_streaming.py blocks (backend/b_state_rendering.py)
+  // State Rendering: the page's own Program.cs (step_progress; backend/PageAgents)
   "/state-rendering": `${PAGES_URL}/state-rendering`,
   "/tool-rendering": `${PAGES_URL}/tool-rendering`,
   "/hitl": `${PAGES_URL}/hitl`,
@@ -43,7 +43,7 @@ const RUNTIMES: Record<string, string> = {
   "/subagents": `${PAGES_URL}/subagents`,
   // Declarative generative UI pages (/ms-agent-dotnet/generative-ui/components/...). Their Vue tabs set up a BuiltInAgent
   // (Components and surfaces, step 2); the page's own path for an existing setup is "Do step 3 only ... Your agent must
-  // pass the run's tools and context to its model": the MS Agent Framework quickstart agent (backend/main.py), which forwards them.
+  // pass the run's tools and context to its model": the MS Agent Framework quickstart agent (backend/AGUIServer), which forwards them.
   "/components": AGENT_URL,
   "/surfaces": AGENT_URL,
   "/catalogs": AGENT_URL,

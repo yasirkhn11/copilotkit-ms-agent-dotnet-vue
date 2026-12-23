@@ -318,6 +318,8 @@ jobs:
           dotnet-version: '10.0.x'
       - name: Restore backend/AGUIServer (dotnet)
         run: cd backend/AGUIServer && dotnet restore
+      - name: Restore backend/PageAgents (dotnet)
+        run: cd backend/PageAgents && dotnet restore
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -363,7 +365,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8681/ 8685/ 8680/api/copilotkit/info 5280/; do
+          for hp in 8681/ 8682/health 8685/ 8680/api/copilotkit/info 5280/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -476,6 +478,8 @@ jobs:
           dotnet-version: '10.0.x'
       - name: Restore backend/AGUIServer (dotnet)
         run: cd backend/AGUIServer && dotnet restore
+      - name: Restore backend/PageAgents (dotnet)
+        run: cd backend/PageAgents && dotnet restore
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -521,7 +525,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8681/ 8685/ 8680/api/copilotkit/info 5280/; do
+          for hp in 8681/ 8682/health 8685/ 8680/api/copilotkit/info 5280/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -648,6 +652,8 @@ jobs:
           dotnet-version: '10.0.x'
       - name: Restore backend/AGUIServer (dotnet)
         run: cd backend/AGUIServer && dotnet restore
+      - name: Restore backend/PageAgents (dotnet)
+        run: cd backend/PageAgents && dotnet restore
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -693,7 +699,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8681/ 8685/ 8680/api/copilotkit/info 5280/; do
+          for hp in 8681/ 8682/health 8685/ 8680/api/copilotkit/info 5280/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
