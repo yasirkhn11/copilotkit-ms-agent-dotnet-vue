@@ -1,0 +1,71 @@
+{
+ "root": "vue/ms-agent-dotnet",
+ "savedAt": "2026-12-23",
+ "pages": {
+  "/vue/ms-agent-dotnet/frontend-tools": [],
+  "/vue/ms-agent-dotnet/telemetry": [],
+  "/vue/ms-agent-dotnet/multi-agent/subagents": [
+   "/vue/ms-agent-dotnet/shared-state",
+   "/vue/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/vue/ms-agent-dotnet/webmcp": [
+   "/vue/ms-agent-dotnet/frontend-tools"
+  ],
+  "/vue/ms-agent-dotnet/build-with-agents": [],
+  "/vue/ms-agent-dotnet": [
+   "/vue/ms-agent-dotnet/backend/copilot-runtime",
+   "/vue/ms-agent-dotnet/inspector"
+  ],
+  "/vue/ms-agent-dotnet/community-frameworks": [],
+  "/vue/ms-agent-dotnet/headless-threads": [
+   "/vue/ms-agent-dotnet/intelligence/quickstart",
+   "/vue/ms-agent-dotnet/intelligence/self-hosting",
+   "/vue/ms-agent-dotnet/intelligence/threads-explained",
+   "/vue/ms-agent-dotnet/threads-import"
+  ],
+  "/vue/ms-agent-dotnet/prebuilt-components": [],
+  "/vue/ms-agent-dotnet/prebuilt-components/copilot-threads-drawer": [],
+  "/vue/ms-agent-dotnet/custom-look-and-feel/headless-ui": [],
+  "/vue/ms-agent-dotnet/custom-look-and-feel/slots": [],
+  "/vue/ms-agent-dotnet/generative-ui/tool-based": [],
+  "/vue/ms-agent-dotnet/generative-ui/state-rendering": [],
+  "/vue/ms-agent-dotnet/generative-ui/tool-rendering": [],
+  "/vue/ms-agent-dotnet/shared-state": [],
+  "/vue/ms-agent-dotnet/generative-ui/mcp-apps": [],
+  "/vue/ms-agent-dotnet/shared-state/rendering-in-app": [],
+  "/vue/ms-agent-dotnet/shared-state/agent-readonly": [],
+  "/vue/ms-agent-dotnet/human-in-the-loop/headless": [
+   "/vue/ms-agent-dotnet/human-in-the-loop/useInterrupt"
+  ],
+  "/vue/ms-agent-dotnet/shared-state/streaming": [],
+  "/vue/ms-agent-dotnet/human-in-the-loop/governed-actions": [],
+  "/vue/ms-agent-dotnet/human-in-the-loop": [],
+  "/vue/ms-agent-dotnet/human-in-the-loop/useInterrupt": [
+   "/vue/ms-agent-dotnet/human-in-the-loop"
+  ],
+  "/vue/ms-agent-dotnet/inspector": [
+   "/vue/ms-agent-dotnet/AG-UI-Streams",
+   "/vue/ms-agent-dotnet/agent-config",
+   "/vue/ms-agent-dotnet/agentic-protocols/ag-ui",
+   "/vue/ms-agent-dotnet/backend/copilot-runtime",
+   "/vue/ms-agent-dotnet/backend/runtime-endpoints",
+   "/vue/ms-agent-dotnet/frontend-tools",
+   "/vue/ms-agent-dotnet/headless-threads",
+   "/vue/ms-agent-dotnet/intelligence/learned-skills",
+   "/vue/ms-agent-dotnet/intelligence/overview",
+   "/vue/ms-agent-dotnet/intelligence/quickstart",
+   "/vue/ms-agent-dotnet/learning",
+   "/vue/ms-agent-dotnet/quickstart",
+   "/vue/ms-agent-dotnet/shared-state",
+   "/vue/ms-agent-dotnet/shared-state/agent-readonly",
+   "/vue/ms-agent-dotnet/troubleshooting/debug-mode",
+   "/vue/ms-agent-dotnet/vs-code-extension"
+  ],
+  "/vue/ms-agent-dotnet/vs-code-extension": [
+   "/vue/ms-agent-dotnet/troubleshooting/event-inspector"
+  ],
+  "/vue/ms-agent-dotnet/agent-app-context": [
+   "/vue/ms-agent-dotnet/quickstart"
+  ]
+ }
+}

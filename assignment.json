@@ -1,0 +1,513 @@
+{
+ "framework": "Microsoft Agent Framework (.NET)",
+ "ui": "vue",
+ "repo": "ms-agent-dotnet-vue",
+ "docBase": "https://docs.copilotkit.ai/vue/ms-agent-dotnet/",
+ "versions": {
+  "@copilotkit/vue": "1.93.1",
+  "@copilotkit/runtime": "1.93.1",
+  "@ag-ui/client": "1.0.6",
+  "vue": "3.5.46",
+  "vite": "8.3.8",
+  "Microsoft.Agents.AI.Hosting.AGUI.AspNetCore": "1.19.0-preview.260822.1",
+  "Microsoft.Agents.AI.OpenAI": "1.19.0",
+  "dotnet-sdk": "10.0"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Home",
+  "packageManager": "npm 11 (Node 26), .NET SDK 10.0"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Quickstart",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: the Vue quickstart registers a BuiltInAgent; it shows no .NET agent code (team doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "build-with-agents",
+   "label": "Build with agents",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "build-with-agents",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-ui",
+   "label": "Fully Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": true,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "shared-state-rendering",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "shared-state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "shared-state-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the agent does not read the context (team doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "hitl",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": true,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "readables",
+   "label": "Readables",
+   "kind": "guide",
+   "group": "Microsoft Agent Framework (Python)",
+   "child": true,
+   "docPath": "agent-app-context",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: the frontend code is Next.js, not Vue (team doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": true,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: the frontend code is Next.js, not Vue (team doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "state-and-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/theming",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/transports",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "sidebarRoot": "ms-agent-dotnet",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+   ],
+   "links": []
+  }
+ ]
+}
